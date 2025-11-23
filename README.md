@@ -23,7 +23,9 @@
          /> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NAYUNCHAN&layout=compact&bg_color=180,00000000,00000000&title_color=29d66b&text_color=29d66b"
            /> </div> 
     </div>
+<div align= "center">
     
+[![Solved.ac Profile](http://mazassumnida.wtf/api/generate_badge?boj=steven7890)](https://solved.ac/steven7890)
 <!--
 **NAYUNCHAN/NAYUNCHAN** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
